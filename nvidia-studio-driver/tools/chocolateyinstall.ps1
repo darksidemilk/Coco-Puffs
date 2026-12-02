@@ -3,10 +3,10 @@ $version      = $env:ChocolateyPackageVersion
 $toolsDir     = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $sources	    = "$toolsDir\files";
 $extractPath  = "$sources\$version"
-$downloadHash = "79586E737D17BD71D654A5235E166C42FB0D20C75F7F88DE37B53D07D43F2FFC"
-$installerHash= "3E72F577762A761DACE74296B26313F5045135FC86F446862A9B1C65E87DCEFC"
+$downloadHash = "84F30E3EBB8906B51BC8ABEDBAD096CBDAE69667A68511DE4FF1F6E85A783282"
+$installerHash= "4049326349CB220F9E3C261D6437B0CE928AC96ABF1999458E271BC006E78E0C"
 $hashType     = "sha256"
-$downloadURL  = "https://us.download.nvidia.com/Windows/621.40/621.40-desktop-win10-win11-64bit-international-nsd-dch-whql.exe"
+$downloadURL  = "https://us.download.nvidia.com/Windows/621.47/621.47-desktop-win10-win11-64bit-international-nsd-dch-whql.exe"
 
 Import-Module "$toolsDir\helpers.psm1"
 
