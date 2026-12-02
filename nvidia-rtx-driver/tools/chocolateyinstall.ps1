@@ -3,10 +3,10 @@ $version      = $env:ChocolateyPackageVersion
 $toolsDir     = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $sources	    = "$toolsDir\files";
 $extractPath  = "$sources\$version"
-$downloadHash = "FA5F56A2BB08FE52995C8C6825816250109366917D7D323D9AC0905F9980C756"
-$installerHash= "3E72F577762A761DACE74296B26313F5045135FC86F446862A9B1C65E87DCEFC"
+$downloadHash = "F6E4B45BD47826B3FCE06BC0A59D80F984340CBF291610993A86030418A1BEA7"
+$installerHash= "4049326349CB220F9E3C261D6437B0CE928AC96ABF1999458E271BC006E78E0C"
 $hashType     = "sha256"
-$downloadURL  = "https://us.download.nvidia.com/Windows/Quadro_Certified/621.40/621.40-quadro-rtx-desktop-notebook-win10-win11-64bit-international-dch-whql.exe"
+$downloadURL  = "https://us.download.nvidia.com/Windows/Quadro_Certified/621.47/621.47-quadro-rtx-desktop-notebook-win10-win11-64bit-international-dch-whql.exe"
 
 Import-Module "$toolsDir\helpers.psm1"
 
